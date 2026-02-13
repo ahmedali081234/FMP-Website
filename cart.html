@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font-awesome.css">
+</head>
+<body class="cart-page">
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Aroma Essence</h1>
+        </div>
+
+        <button id="cart-btn" class="cart-btn" aria-label="View cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+
+        <ul id="nav-list">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="search">
+                <input type="text" placeholder="Search">
+                <button type="button">Search</button>
+            </li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </nav>
+
+    <!-- Cart Display -->
+    <div id="cart-display" class="cart-container">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <button id="close-cart">Close Cart</button>
+    </div>
+
+    <!-- Banner Image -->
+    <div class="cart-banner">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h1>Aroma Essence</h1>
+        <div class="footer-container">
+            <div class="footer-section contact">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Karachi-Pakistan</p>
+                <p><i class="fa-solid fa-envelope"></i> ahmed.ali.081234@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> +92-3222818761</p>
+                <p><i class="fa-solid fa-fax"></i> +92-3318285590</p>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section certificates">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Aroma Essence. All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

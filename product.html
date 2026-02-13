@@ -5,26 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="font-awesome.css">
 </head>
 <body>
-     <!-- navbar -->
-<nav class="navbar">
-<div class="logo">
-<h1>Aroma Essence</h1>
-</div>
-<ul>     
-<li><a href="home.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="product.html">Products</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li> 
-<li class="search">
-<input type="text" placeholder="Search">
-<button type="button">Search</button>
-</li>
-<i class="fa-solid fa-cart-shopping" style="color: #000000; font-size: x-large; cursor: pointer; padding: 0 15px;" ></i>
-</ul>
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Aroma Essence</h1>
+      </div>
+
+  <button id="cart-btn" class="cart-btn" aria-label="View cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-badge" class="cart-badge">0</span>
+  </button>
+
+  <ul id="nav-list">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li class="search">
+      <input type="text" placeholder="Search">
+      <button type="button">Search</button>
+    </li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
 </nav>
 
 <!-- product page -->
@@ -38,42 +45,42 @@
 <div class="cards-container2">
 <div class="product-card">
 <div class="image-box">
-<img src="notorious.avif" alt="">
+<img src="VERDANT.png" alt="">
 </div>
-<h3>NOTORIOUS</h3>
+<h3>VERDANT</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 5,380</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('VERDANT', 'PKR 5,380', 'VERDANT.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="reflection.jpg" alt="">
+<img src="AMBERWOOD.png" alt="">
 </div>
-<h3>REFLECTION</h3>
+<h3>AMBERWOOD</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,050</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('AMBERWOOD', 'PKR 4,050', 'AMBERWOOD.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="the boss.webp" alt="">
+<img src="INFUSE.png" alt="">
 </div>
-<h3>THE BOSS</h3>
+<h3>INFUSE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,380</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('INFUSE', 'PKR 4,380', 'INFUSE.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="urban.avif" alt="">
+<img src="TRANQUIL.png" alt="">
 </div>
-<h3>URBAN</h3>
+<h3>TRANQUIL</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,890</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('TRANQUIL', 'PKR 4,890', 'TRANQUIL.png')">ADD TO BAG</button>
 </div>
 
 </div>
@@ -87,42 +94,42 @@
 <div class="cards-container2">
 <div class="product-card">
 <div class="image-box">
-<img src="dark star.webp" alt="">
+<img src="BELLE-AMOUR.png" alt="">
 </div>
-<h3>DARK STAR</h3>
+<h3>BELLE AMOUR</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,125</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('BELLE AMOUR', 'PKR 4,125', 'BELLE-AMOUR.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="the dutchess.webp" alt="">
+<img src="MYSTIQUE.png" alt="">
 </div>
-<h3>THE DUTCHESS</h3>
+<h3>MYSTIQUE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,000</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('MYSTIQUE', 'PKR 4,000', 'MYSTIQUE.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="floral affair.webp" alt="">
+<img src="ECLIPSE.png" alt="">
 </div>
-<h3>FLORAL AFFAIR</h3>
+<h3>ECLIPSE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 3,315</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('ECLIPSE', 'PKR 3,315', 'ECLIPSE.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="eternal.webp" alt="">
+<img src="ROSE-ELEGANTE.png" alt="">
 </div>
-<h3>ETERNAL</h3>
+<h3>ROSE ELEGANTE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 3,520</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('ROSE ELEGANTE', 'PKR 3,520', 'ROSE-ELEGANTE.png')">ADD TO BAG</button>
 </div>
 
 </div>
@@ -136,42 +143,42 @@
 <div class="cards-container2">
 <div class="product-card">
 <div class="image-box">
-<img src="musk royale.jpg" alt="">
+<img src="AURA-ESSENCE.png" alt="">
 </div>
-<h3>MUSK ROYALE</h3>
+<h3>AURA ESSENCE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 6,890</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('AURA ESSENCE', 'PKR 6,890', 'AURA-ESSENCE.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="verdent.webp" alt="">
+<img src="HAVEN-BLEND.png" alt="">
 </div>
-<h3>VERDENT</h3>
+<h3>HAVEN BLEND</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 4,886</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('HAVEN BLEND', 'PKR 4,886', 'HAVEN-BLEND.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="oud supreme.avif" alt="">
+<img src="ELEMENT-PURE.png" alt="">
 </div>
-<h3>OUD SUPREME</h3>
+<h3>ELEMENT PURE</h3>
 <p class="scent-type">(100 ML)</p>
 <p class="price">PKR 5,990</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('ELEMENT PURE', 'PKR 5,990', 'ELEMENT-PURE.png')">ADD TO BAG</button>
 </div>
 
 <div class="product-card">
 <div class="image-box">
-<img src="magnificent.png" alt="">
+<img src="UNIQUE-SPHERE.png" alt="">
 </div>
-<h3>MAGNIFICENT</h3>
+<h3>UNIQUE SPHERE</h3>
 <p class="scent-type">(115 ML)</p>
 <p class="price">PKR 8,790</p>
-<a href="#" class="view-details-btn">ADD TO BAG</a>
+<button class="view-details-btn" onclick="addToCart('UNIQUE SPHERE', 'PKR 8,790', 'UNIQUE-SPHERE.png')">ADD TO BAG</button>
 </div>
 
 </div>
@@ -221,5 +228,7 @@
 </div>
 
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>

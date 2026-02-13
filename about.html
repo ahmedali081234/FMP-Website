@@ -5,26 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="font-awesome.css">
 </head>
 <body>
     <!-- navbar -->
-<nav class="navbar">
-<div class="logo">
-<h1>Aroma Essence</h1>
-</div>
-<ul>     
-<li><a href="home.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="product.html">Products</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li> 
-<li class="search">
-<input type="text" placeholder="Search">
-<button type="button">Search</button>
-</li>
-<i class="fa-solid fa-cart-shopping" style="color: #000000; font-size: x-large; cursor: pointer; padding: 0 15px;" ></i>
-</ul>
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Aroma Essence</h1>
+      </div>
+
+  <button id="cart-btn" class="cart-btn" aria-label="View cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-badge" class="cart-badge">0</span>
+  </button>
+
+  <ul id="nav-list">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li class="search">
+      <input type="text" placeholder="Search">
+      <button type="button">Search</button>
+    </li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
 </nav>
 
 <!-- about -->
@@ -98,6 +105,6 @@ Our journey began driven by a pure, <br> stylish locally sourced ingredients, si
 
 </footer>
 
-
+<script src="script.js"></script>
 </body>
 </html>

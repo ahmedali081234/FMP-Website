@@ -5,27 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="font-awesome.css">
 </head>
 <body>
 
-     <!-- navbar -->
-<nav class="navbar">
-<div class="logo">
-<h1>Aroma Essence</h1>
-</div>
-<ul>     
-<li><a href="home.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="product.html">Products</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li> 
-<li class="search">
-<input type="text" placeholder="Search">
-<button type="button">Search</button>
-</li>
-<i class="fa-solid fa-cart-shopping" style="color: #000000; font-size: x-large; cursor: pointer; padding: 0 15px;" ></i>
-</ul>
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Aroma Essence</h1>
+      </div>
+
+  <button id="cart-btn" class="cart-btn" aria-label="View cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-badge" class="cart-badge">0</span>
+  </button>
+
+  <ul id="nav-list">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li class="search">
+      <input type="text" placeholder="Search">
+      <button type="button">Search</button>
+    </li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
 </nav>
     
 <!-- blog page -->
@@ -122,3 +129,45 @@
 
 </body>
 </html>
+<script>
+  (function(){
+    var hamb = document.getElementById('hamburger');
+    var navList = document.getElementById('nav-list');
+    var cartBadge = document.getElementById('cart-badge');
+    var cartBtn = document.getElementById('cart-btn');
+
+    function updateCartBadge(){
+      var count = parseInt(localStorage.getItem('cartCount') || '0', 10);
+      cartBadge.textContent = count;
+      cartBadge.style.display = count > 0 ? 'inline-block' : 'none';
+    }
+
+    if(hamb && navList){
+      hamb.addEventListener('click', function(){
+        navList.classList.toggle('show');
+      });
+      window.addEventListener('resize', function(){
+        if(window.innerWidth > 768){ navList.classList.remove('show'); }
+      });
+    }
+
+    document.addEventListener('click', function(e){
+      var target = e.target.closest('.add-to-cart, .view-details-btn');
+      if(target){
+        var count = parseInt(localStorage.getItem('cartCount') || '0', 10) + 1;
+        localStorage.setItem('cartCount', count);
+        updateCartBadge();
+      }
+    }, false);
+
+    if(cartBtn){
+      cartBtn.addEventListener('click', function(){
+        if(window.location.pathname.indexOf('cart') === -1){
+          window.location.href = 'cart.html';
+        } else { window.location.reload(); }
+      });
+    }
+
+    updateCartBadge();
+  })();
+</script>
